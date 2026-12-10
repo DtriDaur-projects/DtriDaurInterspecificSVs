@@ -1,0 +1,13 @@
+configfile: "config/config.yaml"
+
+include: "rules/prep.smk"
+include: "rules/nucmer.smk"
+include: "rules/promer.smk"
+include: "rules/syri.smk"
+
+rule all:
+    input:
+        #collect(rules.syri.output,qspecies="daur",rspecies="dtri"),
+        collect(rules.syri_with_snps.output,qspecies="daur",rspecies="dtri"),
+        rules.nucmer_showcoords.output,
+        #rules.promer_showcoords.output,

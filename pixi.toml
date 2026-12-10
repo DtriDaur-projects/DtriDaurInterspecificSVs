@@ -1,0 +1,17 @@
+[workspace]
+channels = ["conda-forge", "bioconda"]
+name = "DtriDaurInterspecificSVs"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+snakemake = "==9.26.0"
+snakemake-executor-plugin-slurm = "*"
+samtools = "==1.24"
+minimap2 = "==2.31.0"
+seqkit = "==2.13.0"
+mummer4 = "==4.0.1"
+syri = ">=1.8.2,<2"
+numpy = ">=2.0,<2.4"
